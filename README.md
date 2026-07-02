@@ -1,0 +1,1 @@
+Purely for fun. Go to [Google Fonts](https://fonts.google.com/). Choose a font and click "Get Embed Code". Paste the values into the `links` and `css` variables at the top of thise script. Change the `selector` at the top to whatever you want. Then copy/paste this entire thing into the JS dev console in your browser to run it on a page.
